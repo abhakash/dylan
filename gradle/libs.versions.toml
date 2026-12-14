@@ -19,7 +19,7 @@ collectionsImmutable = "0.5.2"
 junit = "4.13.2"
 turbine = "1.2.1"
 detekt = "1.23.8"
-ktlintPlugin = "14.2.0"
+ktlintPlugin = "15.0.1"
 ktlint = "1.5.0"
 
 [libraries]
